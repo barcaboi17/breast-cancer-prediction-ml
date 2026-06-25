@@ -98,5 +98,4 @@ This project is for educational purposes only and should NOT be used for real me
 ---
 
 ## 👤 Author
-
-**Ronak Kashyap** | [GitHub](https://github.com/barcaboi17)
+**Suraj Singh** | [GitHub](https://github.com/barcaboi17)
